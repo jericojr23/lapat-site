@@ -1,4 +1,4 @@
-/* Groove's Passbook Rule tokens (DESIGN.md), light and dark. System fonts only: these pages make no third-party requests. */
+/* Lapat's Passbook Rule tokens (DESIGN.md), light and dark. System fonts only: these pages make no third-party requests. */
 :root {
   --canvas: #f9f8f7; --surface: #fdfdfc; --line: #d6d1cb; --ink: #302d2a; --muted: #67625d; --accent: #7a5010;
   color-scheme: light dark;
